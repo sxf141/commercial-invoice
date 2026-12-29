@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "Plans",
-      "body": "Only Free is available today.",
+      "body": "Only Free is available today. With yearly billing for Repeat or Batch, save 17% compared with monthly billing, rounded to the nearest percent.",
       "items": [
         {
           "title": "Free",
@@ -26,7 +26,7 @@
         },
         {
           "title": "Repeat",
-          "body": "$12.50 a month equivalent, billed $150 yearly. Save 17% compared with monthly billing, rounded to the nearest percent."
+          "body": "$12.50 a month equivalent, billed $150 yearly."
         },
         {
           "title": "Batch",
@@ -34,7 +34,7 @@
         },
         {
           "title": "Batch",
-          "body": "$29.17 a month equivalent, billed $350 yearly. Save 17% compared with monthly billing, rounded to the nearest percent."
+          "body": "$29.17 a month equivalent, billed $350 yearly."
         }
       ]
     },

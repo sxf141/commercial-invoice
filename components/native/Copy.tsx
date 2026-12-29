@@ -1,7 +1,7 @@
 import {Section} from '@/components/Layout';
 import type {NativeRouteProps} from './registry';
 export function Text({text}:{text:string}){
- return <>{text.split(/(\[[^\]]+\]\((?:https:\/\/|\/)[^)]+\))/g).map((paragraph,i)=>{
+ return <>{text.split(/(\[[^\]]+\]\((?:https:\/\/|\/)[^)]*\))/g).map((paragraph,i)=>{
  const match=paragraph.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
  return match?<a key={i} href={match[2]}>{match[1]}</a>:paragraph;
  })}</>
