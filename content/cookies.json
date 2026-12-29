@@ -1,0 +1,19 @@
+{
+  "title": "Commercial Invoice Cookie Policy",
+  "description": "Find out how to manage cookies and site data in your browser and where to ask a privacy question.",
+  "h1": "Cookie Policy",
+  "heroText": "Cookies are small pieces of information a website can store in your browser. Commercial Invoice is an independent site run by its owner and is not affiliated with the brands it names.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "browser-settings",
+      "title": "Manage Browser Storage",
+      "body": "Use your browser’s site settings to view or clear cookies and other site data. Download a PDF of any invoice you need before clearing site data."
+    },
+    {
+      "id": "privacy-questions",
+      "title": "Ask About Site Data",
+      "body": "Read the [Privacy Policy](/privacy/) for information about personal data. If you have a question about browser storage, use the [contact form](/contact/) and include the page and browser you were using."
+    }
+  ]
+}

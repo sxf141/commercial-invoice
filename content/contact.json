@@ -1,0 +1,46 @@
+{
+  "title": "Commercial Invoice Support",
+  "description": "Report an invoice calculation, PDF export, or billing issue through the Commercial Invoice contact form.",
+  "h1": "Commercial Invoice Support",
+  "heroText": "Use the form to report a calculation, export or billing problem, or tell us what you could not complete. Include a reply address if you want a response.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "invoice-issues",
+      "title": "Calculation and export issues",
+      "body": "Include your browser, the steps that led to the issue, what you got and what you expected. Use made-up shipment details to show the problem; for a calculation, include the currency and the amounts involved."
+    },
+    {
+      "id": "billing-and-privacy",
+      "title": "Billing and data requests",
+      "body": "For billing, include the order reference from your receipt and the charge date; never include card details. For a [privacy request](/privacy/), say what you want accessed, corrected or deleted."
+    },
+    {
+      "id": "scope",
+      "title": "Shipment advice",
+      "body": "Contact your carrier or broker for help with classification or clearance. See [billing and cancellation terms](/terms/) for subscription questions."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Commercial Invoice",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Support",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

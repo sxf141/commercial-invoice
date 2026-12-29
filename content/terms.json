@@ -1,0 +1,41 @@
+{
+  "title": "Commercial Invoice Terms",
+  "description": "Read the terms for preparing shipment invoices and checking them before use.",
+  "h1": "Terms of Use",
+  "heroText": "Commercial Invoice is an independent site run by its owner and is not affiliated with the brands it names.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "document-responsibility",
+      "title": "Review Before Sending",
+      "body": "You are responsible for the information you enter in the [invoice generator](/), including the buyer address, item description and unit price. Check each line total, any shipping charges and the invoice total against your shipment records before sending the document."
+    },
+    {
+      "id": "shipment-requirements",
+      "title": "Check Shipment Requirements",
+      "body": "The tool’s checks do not determine whether a document meets the requirements for your shipment. Ask your carrier or the relevant customs authority what they require, and see the [Privacy Policy](/privacy/) before entering shipment details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Commercial Invoice",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of Use",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      }
+    ]
+  }
+}

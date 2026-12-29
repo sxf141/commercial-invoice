@@ -1,0 +1,16 @@
+{
+  "name": "Commercial Invoice",
+  "short_name": "Commercial Invoice",
+  "description": "Create, review and download a commercial invoice in your browser without an account.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#63d5f6",
+  "theme_color": "#63d5f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

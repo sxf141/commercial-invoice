@@ -1,0 +1,19 @@
+{
+  "title": "Commercial Invoice Refunds and Cancellation",
+  "description": "Find out how to request a refund for a paid plan or ask about stopping a renewal.",
+  "h1": "Refunds and Cancellation",
+  "heroText": "Commercial Invoice is an independent site run by its owner and is not affiliated with the brands it names.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "refund-requests",
+      "title": "Request a Refund",
+      "body": "Use the [contact form](/contact/) with the charge date, plan name and reason for your request. If you paid for a promised feature that is not delivered, the payment will be refunded."
+    },
+    {
+      "id": "renewal-questions",
+      "title": "Stopping a Renewal",
+      "body": "To request cancellation, use the same contact form and include the plan name and the next renewal date shown on your billing record, if available. See [Pricing](/pricing/) for the available billing periods."
+    }
+  ]
+}

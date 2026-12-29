@@ -1,0 +1,96 @@
+{
+  "title": "Commercial Invoice — Free Template and PDF Generator",
+  "description": "Create a free commercial invoice for one shipment at a time. Check line totals and charges, then download a PDF or print the same invoice.",
+  "h1": "Commercial Invoice",
+  "heroText": "Use this free commercial invoice template for one shipment at a time. Enter your shipment details, review the amounts and export without opening an account or formatting a spreadsheet.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "How totals are calculated",
+      "body": "The commercial invoice generator recalculates as you edit. Use the currency agreed for the transaction; changing it does not convert the amounts.",
+      "items": [
+        {
+          "title": "Line total",
+          "body": "Multiply the quantity by the unit price. If your order prices items by the carton, use the number of cartons and the price per carton."
+        },
+        {
+          "title": "Invoice total",
+          "body": "Review the goods subtotal and charges separately. Check the sales agreement before adding freight or insurance so you do not add a cost already included in the goods price."
+        }
+      ]
+    },
+    {
+      "id": "fields-and-example",
+      "title": "Fill in a shipment",
+      "body": "The [U.S. International Trade Administration sample](https://beta.trade.gov/article?id=Commercial-Invoice) separates the buyer from the delivery party when they differ. This fictional shipment shows how that distinction carries through to the line items and amounts (source read December 29, 2026).",
+      "steps": [
+        {
+          "title": "Identify the parties",
+          "body": "Use the seller address for the business issuing the document and the buyer address for the business buying the goods. If the cartons go to a different warehouse, identify that delivery party separately rather than replacing the buyer."
+        },
+        {
+          "title": "Identify the transaction",
+          "body": "Use an invoice number you can find again in your records, such as CI-1042. Use the invoice date, and record the agreed terms for the shipment rather than terms copied from a previous order."
+        },
+        {
+          "title": "Describe the goods",
+          "body": "Write an item description such as ‘steel shelf brackets for retail shelving’ instead of ‘parts.’ Use the same unit for the count and price: 12 individual brackets at USD 18.50 each is not 12 cartons of brackets."
+        },
+        {
+          "title": "Check the example total",
+          "body": "The brackets make a goods subtotal of USD 222.00. If USD 8.00 in shipping charges is the only additional charge, the invoice total is USD 230.00."
+        },
+        {
+          "title": "Confirm origin and classification",
+          "body": "If origin is missing, check the supplier’s records for the country of origin rather than assuming it is the country you ship from. Confirm the HS code, an identifier for the goods’ tariff classification, if your shipment requires one."
+        }
+      ]
+    },
+    {
+      "id": "review-and-limits",
+      "title": "Review before sending",
+      "body": "Treat a field-linked check as a next step, not a customs decision. [U.S. import invoice rules](https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-F/section-141.86) are one example of destination-specific requirements; confirm what your carrier or broker needs for your route (source read December 29, 2026).",
+      "items": [
+        {
+          "title": "Keep confirmed details",
+          "body": "Compare the draft with the order and packing records. Keep details that match; if the counts differ, verify what is actually packed before choosing which number belongs on the invoice."
+        },
+        {
+          "title": "Resolve uncertain amounts",
+          "body": "Follow an amount warning back to its field and correct the entry. Do not treat an unconfirmed value as zero. If the price is disputed, settle it against the order before handing off the document."
+        },
+        {
+          "title": "Inspect the file you send",
+          "body": "The local PDF download and print layout use the same reviewed invoice. Open the exported file and check names, amounts and page breaks; export again if you correct the draft after downloading."
+        },
+        {
+          "title": "Help with the next step",
+          "body": "Read [how invoice data is handled](/privacy/), [report an export problem](/contact/), or [compare plans for repeat shipments](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Prepare your shipment invoice",
+      "body": "[Create an invoice](/#tool)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Commercial Invoice",
+        "url": "https://site.example/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+}
