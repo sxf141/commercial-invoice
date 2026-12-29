@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "method",
-      "title": "From details to document",
-      "body": "Your browser uses the parties, goods, terms and charges you enter to calculate amounts, flag fields for review and produce a matching PDF and print layout. See [how we handle invoice data](/privacy/)."
+      "title": "From order to PDF",
+      "body": "The [commercial invoice generator](/#tool) calculates each line from the quantity and unit price. Freight and insurance stay separate so you can compare them with the order before printing or saving a PDF. See [where your draft stays](/privacy/)."
     },
     {
       "id": "boundaries",
-      "title": "What stays with you",
-      "body": "The tool does not select tariff classifications, file declarations or submit paperwork to a carrier. You decide which values and shipment details are ready to send."
+      "title": "What you verify",
+      "body": "A check can point to an empty country of origin. It cannot tell you where the goods were made. You confirm origin, tariff codes and destination requirements. The tool doesn’t file declarations or send documents to carriers."
     },
     {
       "id": "operator",
       "title": "Who runs the site",
-      "body": "Commercial Invoice is an independent site run by its owner and is not affiliated with the brands it names. Use the [contact form](/contact/) to suggest a correction to a field explanation or worked example."
+      "body": "Commercial Invoice is an independent site run by its owner, with no affiliation to the brands mentioned. Use the [contact form](/contact/) to flag a field or example that needs correcting."
     }
   ],
   "schema": {

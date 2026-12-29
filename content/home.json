@@ -7,73 +7,73 @@
   "sections": [
     {
       "id": "tool",
-      "title": "How totals are calculated",
-      "body": "The commercial invoice generator recalculates as you edit. Use the currency agreed for the transaction; changing it does not convert the amounts.",
+      "title": "How the totals work",
+      "body": "Enter a quantity and unit price to see a line amount. The commercial invoice generator recalculates as you edit. Use the three-letter currency code on your order. Changing USD to CAD changes the label, not the exchange rate or the amounts.",
       "items": [
         {
-          "title": "Line total",
-          "body": "Multiply the quantity by the unit price. If your order prices items by the carton, use the number of cartons and the price per carton."
+          "title": "Line amounts",
+          "body": "Each quantity is multiplied by its unit price. The result rounds to two decimal places before it joins the goods subtotal. For example, 3 units at 2.675 give a line amount of 8.03."
         },
         {
-          "title": "Invoice total",
-          "body": "Review the goods subtotal and charges separately. Check the sales agreement before adding freight or insurance so you do not add a cost already included in the goods price."
+          "title": "Freight and insurance",
+          "body": "Open More options to add these charges to the subtotal. If the sale price already includes freight, adding it here would charge for it twice."
         }
       ]
     },
     {
       "id": "fields-and-example",
       "title": "Fill in a shipment",
-      "body": "The [U.S. International Trade Administration sample](https://beta.trade.gov/article?id=Commercial-Invoice) separates the buyer from the delivery party when they differ. This fictional shipment shows how that distinction carries through to the line items and amounts (source read December 29, 2026).",
+      "body": "Suppose a retailer in one city buys brackets for a warehouse in another. The [U.S. International Trade Administration sample](https://beta.trade.gov/article?id=Commercial-Invoice) shows why the buyer and delivery party have separate fields (checked December 29, 2026).",
       "steps": [
         {
-          "title": "Identify the parties",
-          "body": "Use the seller address for the business issuing the document and the buyer address for the business buying the goods. If the cartons go to a different warehouse, identify that delivery party separately rather than replacing the buyer."
+          "title": "Identify the sale",
+          "body": "Enter the number from your records, such as CI-1042, and the invoice date. Keep the purchase order number as a separate reference under More options."
         },
         {
-          "title": "Identify the transaction",
-          "body": "Use an invoice number you can find again in your records, such as CI-1042. Use the invoice date, and record the agreed terms for the shipment rather than terms copied from a previous order."
+          "title": "Name the parties",
+          "body": "Enter your business as the seller and the retailer as the buyer, with both addresses. Put the warehouse in the delivery field and record the agreed delivery terms."
         },
         {
           "title": "Describe the goods",
-          "body": "Write an item description such as ‘steel shelf brackets for retail shelving’ instead of ‘parts.’ Use the same unit for the count and price: 12 individual brackets at USD 18.50 each is not 12 cartons of brackets."
+          "body": "Write ‘steel shelf brackets for retail shelving’ rather than ‘parts.’ If the price is per bracket, count individual brackets even when they travel in cartons."
         },
         {
-          "title": "Check the example total",
-          "body": "The brackets make a goods subtotal of USD 222.00. If USD 8.00 in shipping charges is the only additional charge, the invoice total is USD 230.00."
+          "title": "Check the amount",
+          "body": "At USD 18.50 each, 12 brackets give a subtotal of USD 222.00. Add USD 8.00 in freight for a total of USD 230.00. Use Add item for goods sold at another price."
         },
         {
           "title": "Confirm origin and classification",
-          "body": "If origin is missing, check the supplier’s records for the country of origin rather than assuming it is the country you ship from. Confirm the HS code, an identifier for the goods’ tariff classification, if your shipment requires one."
+          "body": "Check supplier records for the country of origin. It may differ from the dispatch country. Verify the HS code, which identifies the tariff classification, for each type of goods."
         }
       ]
     },
     {
       "id": "review-and-limits",
-      "title": "Review before sending",
-      "body": "Treat a field-linked check as a next step, not a customs decision. [U.S. import invoice rules](https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-F/section-141.86) are one example of destination-specific requirements; confirm what your carrier or broker needs for your route (source read December 29, 2026).",
+      "title": "Before you send the PDF",
+      "body": "A missing field in review links back to its input. It isn’t a customs ruling. [U.S. import invoice rules](https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-F/section-141.86) illustrate how requirements vary by destination (checked December 29, 2026). Ask your broker or carrier what your route requires.",
       "items": [
         {
-          "title": "Keep confirmed details",
-          "body": "Compare the draft with the order and packing records. Keep details that match; if the counts differ, verify what is actually packed before choosing which number belongs on the invoice."
+          "title": "Compare the packing list",
+          "body": "Match each description, count and weight to what’s packed. If only part of the order ships today, check which quantities belong on this invoice."
         },
         {
-          "title": "Resolve uncertain amounts",
-          "body": "Follow an amount warning back to its field and correct the entry. Do not treat an unconfirmed value as zero. If the price is disputed, settle it against the order before handing off the document."
+          "title": "Resolve uncertain prices",
+          "body": "Use a decimal point without a currency symbol. A zero price is an actual value, so don’t use it to stand in for a price you still need to confirm."
         },
         {
-          "title": "Inspect the file you send",
-          "body": "The local PDF download and print layout use the same reviewed invoice. Open the exported file and check names, amounts and page breaks; export again if you correct the draft after downloading."
+          "title": "Check the pages",
+          "body": "Choose A4 or Letter under More options. Print and PDF use the same reviewed values. Open the file to check addresses and page breaks. If you make changes, download a fresh copy."
         },
         {
-          "title": "Help with the next step",
-          "body": "Read [how invoice data is handled](/privacy/), [report an export problem](/contact/), or [compare plans for repeat shipments](/pricing/)."
+          "title": "Get help",
+          "body": "Read [how drafts are stored](/privacy/), [report an export issue](/contact/) or [compare plans for repeat shipments](/pricing/)."
         }
       ]
     },
     {
       "id": "start",
       "title": "Prepare your shipment invoice",
-      "body": "[Create an invoice](/#tool)."
+      "body": "[Create an invoice](#tool)"
     }
   ],
   "schema": {

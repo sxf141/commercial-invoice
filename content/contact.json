@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "invoice-issues",
-      "title": "Calculation and export issues",
-      "body": "Include your browser, the steps that led to the issue, what you got and what you expected. Use made-up shipment details to show the problem; for a calculation, include the currency and the amounts involved."
+      "title": "Calculation or PDF issues",
+      "body": "Tell us your browser and what you pressed in the [invoice editor](/). For a total that looks wrong, give a made-up example with the currency, quantity, unit price and charges. Include the amount you expected and the one you saw. Leave out customer details."
     },
     {
       "id": "billing-and-privacy",
       "title": "Billing and data requests",
-      "body": "For billing, include the order reference from your receipt and the charge date; never include card details. For a [privacy request](/privacy/), say what you want accessed, corrected or deleted."
+      "body": "For a charge, include the date and receipt reference, never your card number. For a [privacy request](/privacy/), tell us which record you want to see, correct or delete."
     },
     {
       "id": "scope",
       "title": "Shipment advice",
-      "body": "Contact your carrier or broker for help with classification or clearance. See [billing and cancellation terms](/terms/) for subscription questions."
+      "body": "Ask your carrier or customs broker about HS codes and clearance requirements. For questions about renewals, see the [billing and cancellation terms](/terms/)."
     }
   ],
   "schema": {

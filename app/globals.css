@@ -49,3 +49,16 @@
 @media(max-width:640px){.row-fold:not(:has(details[open])){display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}.row-fold:not(:has(details[open])) .ci-fold{margin:0;padding:0}}
 .inside{padding-bottom:64px}.inside .page-head{background:#63d5f6;text-align:center;padding:clamp(36px,6vw,84px) 20px}.inside .page-head h1{font:400 clamp(40px,5vw,76px)/1.03 'Changa One',sans-serif;max-width:22ch;margin:auto;text-wrap:balance}.page-head p{max-width:63ch;margin:20px auto 0;text-wrap:balance}.inside article:not(.ss-plan),.related{max-width:880px;margin-inline:auto}.inside .related{padding:24px;text-align:center}.helpDesk{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);padding-block:48px;align-items:start}.helpDesk form{background:#e3f8fe;padding:clamp(20px,3vw,40px);display:grid;gap:20px;border-radius:16px}.helpDesk label{display:grid;gap:8px;font-weight:700}.helpDesk input,.helpDesk textarea{font:inherit;font-weight:400;width:100%;padding:12px;background:white;color:#092737;border:2px solid #577889;border-radius:6px}.helpDesk textarea{min-height:180px}.helpDesk :is(input,textarea):hover{border-color:#092737}.helpDesk .ss-section{padding:0 0 32px}.prices .ss-plan{background:#e6f7fc;padding:24px;border-radius:14px;text-align:left}.prices .ss-plan:first-child{background:#63d5f6}.prices table{width:100%;min-width:580px;text-align:left;font-variant-numeric:tabular-nums;border-collapse:collapse}.prices :is(th,td){padding:16px}.prices th{background:#092737;color:white}.prices tr:nth-child(odd) td{background:#e6f7fc}.prices .ss-scroll{overflow-x:auto}.inside .ss-section p{max-width:78ch}.inside p{line-height:1.55}.prices .ss-primary,.helpDesk button{background:#064986;color:white;border:0;border-radius:8px;padding:14px 20px;display:inline-block;font-weight:700}.prices .ss-primary:hover,.helpDesk button:hover{background:#073458}.helpDesk button:active,.prices .ss-primary:active{background:#092737}@media(max-width:780px){.helpDesk{grid-template-columns:100%}}
 .inside article .ss-section.ss-lines{display:block}.inside article .ss-section>.ss-container{width:100%;margin-inline:auto}.inside article:not(.ss-plan){width:calc(100% - 2 * var(--ss-gutter));min-width:0}.inside .helpDesk article{width:100%}.conditions{display:grid;grid-template-columns:1fr 3fr;gap:28px}.conditions nav{display:grid;gap:12px;align-content:start;padding-top:var(--ss-section)}@media(max-width:720px){.conditions{grid-template-columns:100%}.conditions article{width:100%}}
+main>.reading.ss-container{grid-column:feature;inline-size:100%;margin-inline:0}.reading>.ss-section.ss-lines{display:block}.reading>.ss-section>.ss-container{width:100%;margin-inline:auto}
+/* Preserve the total and review action in the initial phone viewport. */
+@media screen and (min-width:375px) and (max-width:640px){
+ .entry .metadata{grid-template-columns:minmax(0,1fr) 127px 65px;align-items:end}
+ .entry .metadata>:first-child{grid-column:auto}
+ .metadata input[type=date]{appearance:none;min-width:0;padding-inline:3px;font-size:15px}
+ .entry .metadata label{font-size:14px}
+ .entry .totalbar{gap:6px}
+ .entry .sum{padding:4px 12px;font-size:16px}
+ .entry .parties textarea{height:60px}
+ .entry .item,.entry{row-gap:6px}
+}
+.entry .sum,.entry .ci-row strong{overflow-wrap:anywhere;min-width:0}

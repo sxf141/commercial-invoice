@@ -13,7 +13,13 @@
     {
       "id": "warranty-boundary",
       "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important.",
+      "items": [
+        {
+          "title": "Shipment checks",
+          "body": "The [invoice editor](/#tool) does not verify a tariff classification or file a customs declaration. Before you send a PDF, confirm the codes, origin and values against your records."
+        }
+      ]
     },
     {
       "id": "liability",
@@ -33,7 +39,13 @@
     {
       "id": "terms",
       "title": "Terms",
-      "body": "By using Commercial Invoice you agree to these terms. If you do not agree, please stop using the site. The basic tool is free to use; use beyond the free allowance needs an account, and the price, renewal, cancellation and refund of a paid plan are as stated on the pricing page and in the refund policy."
+      "body": "By using Commercial Invoice you agree to these terms. If you do not agree, please stop using the site. The basic tool is free to use; use beyond the free allowance needs an account, and the price, renewal, cancellation and refund of a paid plan are as stated on the pricing page and in the refund policy.",
+      "items": [
+        {
+          "title": "Plan availability",
+          "body": "Only Free is available. See [pricing](/pricing/) for the planned subscriptions and the [refund policy](/refund/) for cancellation terms."
+        }
+      ]
     },
     {
       "id": "your-content",

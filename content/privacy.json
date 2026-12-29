@@ -8,22 +8,22 @@
     {
       "id": "shipment-data",
       "title": "Shipment details",
-      "body": "Your browser uses the shipment information and settings you provide to prepare your invoice; the site does not receive those values. Files you save remain under your control."
+      "body": "The [invoice editor](/#tool) keeps one draft in this browser when local storage is available. Names, addresses, prices and any logo stay on your device. On a shared computer, download your PDF and clear the draft under More options before leaving."
     },
     {
       "id": "account-and-payment",
-      "title": "Account and payment records",
-      "body": "The sign-in provider processes your account email for sign-in, purchases, receipts and notices; it is kept while the account is open and deleted on request after closure. The hosted payment provider holds payment details; this site does not store them."
+      "title": "Accounts and payments",
+      "body": "Free invoices need no account. For account services, the sign-in provider processes your email for access, purchases, receipts and notices. It is kept while the account is open and deleted on request after closure. The hosted payment provider holds card details, not this site."
     },
     {
       "id": "cookies",
       "title": "Cookies",
-      "body": "Only cookies needed for sign-in and checkout are used; there are no advertising or tracking cookies. See the [cookie policy](/cookies/) for how to clear them."
+      "body": "Only essential cookies for sign-in and checkout are permitted. We use no advertising or tracking cookies. The [cookie policy](/cookies/) explains how to clear browser data."
     },
     {
       "id": "rights",
       "title": "Privacy requests",
-      "body": "Use the [contact form](/contact/) to request access, correction or deletion, and describe which account or message the request concerns. The site uses the information in your message to respond; do not include shipment files or payment details."
+      "body": "Request access, correction or deletion through the [contact form](/contact/). We store your email and message to respond. Identify the account or message concerned without sending shipment records or card details."
     },
     {
       "id": "your-files",
