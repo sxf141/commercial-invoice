@@ -50,7 +50,7 @@ export default function InvoiceTool({w}:{w:UiStrings}){
  {error&&<small role="alert" id={id+'-error'}>{error}</small>}</Field>
  }
  function move(i:number,by:number){const items=d.items.slice();items.splice(i+by,0,...items.splice(i,1));update({...d,items});focus(fid('description',i+by))}
- function action(text:string,fn:()=>void){return <button type="button" className="quiet" disabled={busy} onClick={fn}>{text}</button>}
+ function action(text:string,fn:()=>void,className="quiet"){return <button type="button" className={className} disabled={busy} onClick={fn}>{text}</button>}
  function logo(file?:File){
  const seq=++logoSequence.current;if(!file)return;
  if(!['image/png','image/jpeg'].includes(file.type)||file.size>=2000000){setLogoError(true);return}
@@ -81,7 +81,7 @@ export default function InvoiceTool({w}:{w:UiStrings}){
  {d.items.length>1&&<div className="ci-row"><strong>{w.line} {i+1}</strong>{i>0&&action(w.up,()=>move(i,-1))}{i+1<d.items.length&&action(w.down,()=>move(i,1))}{action(w.remove,()=>update({...d,items:d.items.filter((_,j)=>j!==i)}))}</div>}
  <div className="goods">{input('description',i)}<div className="pair">{input('hs',i)}{input('origin',i)}</div></div>
  <div className="pair amounts"><div className="pair">{input('unit',i)}{input('quantity',i)}</div><div className="pair">{input('price',i)}{input('weight',i)}</div></div>
- {numeric(item.price)&&numeric(item.quantity)&&<div className="ci-row">{action(w.duplicate,()=>{const items=d.items.slice();items.splice(i+1,0,{...item});update({...d,items});focus(fid('description',i+1))})}<strong>{w.amount}: {d.currency} {totals.lines[i]}</strong></div>}
+ {numeric(item.price)&&numeric(item.quantity)&&<div className="ss-switcher">{action(w.duplicate,()=>{const items=d.items.slice();items.splice(i+1,0,{...item});update({...d,items});focus(fid('description',i+1))},"ss-secondary")}<strong>{w.amount}: {d.currency} {totals.lines[i]}</strong></div>}
  </div>)}
  <div className="row-fold"><div className="ci-row">{action(w.add,()=>{update({...d,items:[...d.items,blankItem()]});focus(fid('description',d.items.length))})}{old&&action(w.undo,()=>reset(old))}</div>
  <details className="ci-fold"><summary>{w.more}</summary>
