@@ -8,9 +8,9 @@ export default function PricingPage({config,content,route}:NativeRouteProps){
  <header className="page-head"><h1>{content.h1}</h1><p>{renderCopy(content.heroText)}</p></header>
  {content.sections.map(part=><Section key={part.id} id={part.id} title={part.title}>
  <p>{part.body}</p>
- {part.items?.length?<Plans>{part.items.filter((it,i,all)=>all.findIndex(x=>x.title===it.title)===i).map((item,i)=>{
+ {part.items?.length?<div className="ss-stack">{[true,false].map(free=><Plans key={String(free)}>{part.items?.filter((it,i,all)=>(i===0)===free && all.findIndex(x=>x.title===it.title)===i).map(item=>{
  const [price,...rest]=item.body.split(' ');
- return <PlanCard key={item.title} name={item.title} price={price.replace(/\.$/,'')} featured={!i} terms={rest.join(' ')} features={part.items?.filter(x=>x.title===item.title&&x!==item).map(x=>x.body)} action={!i?<a className="ss-primary" href="/">{w.create}</a>:undefined}/>})}</Plans>:null}
+ return <PlanCard key={item.title} name={item.title} price={price.replace(/\.$/,'')} featured={free} terms={rest.join(' ')} features={part.items?.filter(x=>x.title===item.title&&x!==item).map(x=>x.body)} action={free?<a className="ss-primary" href="/">{w.create}</a>:undefined}/>})}</Plans>)}</div>:null}
  {part.table?<div className="ss-scroll"><table><thead><tr>{part.table.columns.map(col=><th key={col}>{col}</th>)}</tr></thead><tbody>{part.table.rows.map((row,i)=><tr key={i}>{row.cells.map((cell,j)=><td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>:null}
  {!part.items&&!part.table&&content.faq?<Faq items={content.faq}/>:null}
  </Section>)}
