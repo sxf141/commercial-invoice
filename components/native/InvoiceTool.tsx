@@ -31,11 +31,12 @@ function getWarnings(d:Draft,w:UiStrings){
  return Object.entries(checks);
 }
 export default function InvoiceTool({w}:{w:UiStrings}){
- const [d,set]=useState(blankInvoice),[ready,mount]=useState(false),[notice,tell]=useState(''),[ask,confirm]=useState(false),[old,remember]=useState<Draft|null>(null),[personal,preserve]=useState<Draft|null>(null);
+ const [d,set]=useState<Draft>(()=>({...blankInvoice(),items:[{...blankItem(),quantity:'12',price:'18.50'}]})),[ready,mount]=useState(false),[notice,tell]=useState(''),[ask,confirm]=useState(false),[old,remember]=useState<Draft|null>(null),[personal,preserve]=useState<Draft|null>(null);
  const [show,review]=useState(false),[attempt,tried]=useState(false),[logoError,setLogoError]=useState(false),[status,message]=useState(''),[progress,at]=useState<number|null>(null);
+ const initial=useRef(d);
  const logoSequence=useRef(0);
  useEffect(()=>{try{const raw=localStorage.getItem(key);if(raw){const saved=JSON.parse(raw);if(saved?.items?.length){set(saved);tell(w.restored)}}}catch{tell(w.saveFail)}mount(true)},[w]);
- useEffect(()=>{if(ready&&!personal)try{const raw=JSON.stringify(d);if(raw===JSON.stringify(blankInvoice()))localStorage.removeItem(key);else localStorage.setItem(key,raw)}catch{tell(w.saveFail)}},[d,personal,ready,w]);
+ useEffect(()=>{if(ready&&!personal&&d!==initial.current)try{const raw=JSON.stringify(d);if(raw===JSON.stringify(blankInvoice()))localStorage.removeItem(key);else localStorage.setItem(key,raw)}catch{tell(w.saveFail)}},[d,personal,ready,w]);
  const errors=validate(d,w),missing=Object.keys(errors)[0],checks=getWarnings(d,w),totals=calculate(d),doc=documentRows(d,w),busy=progress!==null;
  const sample:Draft={...blankInvoice(),number:'CI-1042',date:'2026-12-29',seller:w.sampleSeller,buyer:w.sampleBuyer,terms:w.sampleTerms,freight:'8',items:[{description:w.sampleGoods,origin:w.sampleOrigin,hs:'830250',unit:w.sampleUnit,quantity:'12',price:'18.50',weight:'4'}]};
  function update(next:Draft){set(next);confirm(false);remember(null);if(notice===w.restored)tell('')}
