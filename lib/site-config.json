@@ -1,0 +1,937 @@
+{
+  "title": "Commercial Invoice",
+  "description": "Create, review and download a commercial invoice in your browser without an account.",
+  "brandName": "Commercial Invoice",
+  "domain": "commercial-invoice.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Commercial Invoice — Free Template and PDF Generator",
+      "description": "Create a free commercial invoice for one shipment at a time. Check line totals and charges, then download a PDF or print the same invoice.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Commercial Invoice",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "aa86bd0d69fb061e57efcc78ec47cd3cf4389b3030ae3d8c1648039749200874",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:80e8a7900dce292ba23f6f54a166b8cd5ac8cea71e8aca7a14a90db4a81b9c76",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Commercial Invoice Software Pricing",
+      "description": "Compare commercial invoice software pricing for one-off shipments, reuse of party and item details, and batch preparation from a shipment CSV.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:b362b93efc4082057f0015734c3c50725a12eb34cba68f0d15e92bcc580bf862",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "Commercial Invoice — About the Site",
+      "description": "Who runs Commercial Invoice, how shipment details become a reviewed invoice, and where the shipper’s judgment matters.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a9356725283e5673f4824bf702bcec4edf1c4a20cfa7507772f1d4335d790b16",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:94619dddc84b1e82feaa57366db03fe1e006c48952f1a4d121817c893baeb007",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Commercial Invoice Support",
+      "description": "Report an invoice calculation, PDF export, or billing issue through the Commercial Invoice contact form.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d73dc9937e37f2fb05b945feb0ddf66b645354158efdb89b2988155d744470c2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:79fea518d7f53713e5006ce221211147cc00fe83846ea5a51252513b7c12633b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Commercial Invoice Privacy Policy",
+      "description": "How Commercial Invoice handles shipment details, sign-in information, hosted payments and privacy requests.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0face61fda69043aa8be204a7ac5ddb0dfbc4a82e553d0557897ebfcbebd8080",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Commercial Invoice Terms",
+      "description": "Read the terms for preparing shipment invoices and checking them before use.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5401aba8fe3aa154783475b5991a20898f65568f94dc29b91c1da2d8125afc57",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Commercial Invoice Cookie Policy",
+      "description": "Find out how to manage cookies and site data in your browser and where to ask a privacy question.",
+      "index": false,
+      "canonical": "/https://site.example/cookies/",
+      "navLabel": "Commercial Invoice Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:253ba36bb668d5e89552be7b428e3bf346f3b59d7812c835ca37c0b57602414d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Commercial Invoice Refunds and Cancellation",
+      "description": "Find out how to request a refund for a paid plan or ask about stopping a renewal.",
+      "index": false,
+      "canonical": "/https://site.example/refund/",
+      "navLabel": "Commercial Invoice Refunds and Cancellation",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:98b2597712bf83e32cc4889460edd0aca08db81f0772da8c7a45edecc2923dc2",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Commercial Invoice",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#63d5f6",
+    "surface": "#ffffff",
+    "text": "#092737",
+    "accent": "#004f78",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "iconLanguage": "",
+    "sectionSequence": [],
+    "density": "compact",
+    "motion": "subtle",
+    "motionMotifs": [
+      ""
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#63d5f6",
+      "surface": "#ffffff",
+      "text": "#092737",
+      "accent": "#004f78",
+      "secondary": "#dcf5fc",
+      "gradient": {
+        "angle": 180,
+        "from": "#57c5e7",
+        "to": "#45add0"
+      },
+      "font": "'Source Sans 3', sans-serif",
+      "headingFont": "'Changa One', sans-serif"
+    },
+    "variantDefaults": {
+      "tool": "",
+      "controls": "",
+      "states": "",
+      "actions": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.85,
+        "group": 0.9,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "The ship-to address can differ",
+      "lede": "Keep the buyer on your invoice even when the cartons go to another warehouse."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "双切口复写联随货行落下实算金额",
+              "capability": "invoice"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "tool"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "fields-and-example",
+              "span": 8
+            },
+            {
+              "type": "media",
+              "source": "fields-and-example",
+              "span": 4
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "review-and-limits"
+            },
+            {
+              "type": "actions",
+              "source": "start"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "实际支持表单 data-shipsite-contact 与发送状态"
+          },
+          {
+            "type": "prose",
+            "source": "invoice-issues"
+          },
+          {
+            "type": "prose",
+            "source": "billing-and-privacy"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "boundaries"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "双切口复写联随货行落下实算金额",
+                "capability": "invoice"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "tool"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "steps",
+                "source": "fields-and-example",
+                "span": 8
+              },
+              {
+                "type": "media",
+                "source": "fields-and-example",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "review-and-limits"
+              },
+              {
+                "type": "actions",
+                "source": "start"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "invoice",
+      "title": "Commercial Invoice",
+      "jtbd": "Turn shipment parties, currency, terms, item details and charges into a reviewed invoice with live totals, field-linked checks and a matching local PDF and print layout.",
+      "inputs": [
+        {
+          "id": "number",
+          "kind": "text",
+          "label": "Invoice number"
+        },
+        {
+          "id": "date",
+          "kind": "text",
+          "label": "Invoice date"
+        },
+        {
+          "id": "currency",
+          "kind": "text",
+          "label": "Currency",
+          "required": true
+        },
+        {
+          "id": "seller",
+          "kind": "text",
+          "label": "Seller and address"
+        },
+        {
+          "id": "buyer",
+          "kind": "text",
+          "label": "Buyer and address"
+        },
+        {
+          "id": "delivery",
+          "kind": "text",
+          "label": "Delivery party and address"
+        },
+        {
+          "id": "terms",
+          "kind": "text",
+          "label": "Terms and named place"
+        },
+        {
+          "id": "description",
+          "kind": "text",
+          "label": "Item description"
+        },
+        {
+          "id": "hs",
+          "kind": "text",
+          "label": "HS code"
+        },
+        {
+          "id": "origin",
+          "kind": "text",
+          "label": "Country of origin"
+        },
+        {
+          "id": "unit",
+          "kind": "text",
+          "label": "Unit"
+        },
+        {
+          "id": "quantity",
+          "kind": "number",
+          "label": "Quantity",
+          "required": true
+        },
+        {
+          "id": "price",
+          "kind": "number",
+          "label": "Unit price",
+          "required": true
+        },
+        {
+          "id": "weight",
+          "kind": "number",
+          "label": "Net weight (kg)"
+        },
+        {
+          "id": "freight",
+          "kind": "number",
+          "label": "Shipping charges"
+        },
+        {
+          "id": "insurance",
+          "kind": "number",
+          "label": "Insurance"
+        }
+      ],
+      "output": {
+        "label": "Reviewed invoice",
+        "description": "Check item totals, shipping charges and missing details, then download or print the same invoice."
+      },
+      "acceptance": [
+        {
+          "id": "brackets",
+          "given": {
+            "number": "CI-1042",
+            "date": "2026-12-29",
+            "seller": "Reed Works, 12 Main St, Boston, USA",
+            "buyer": "Bay Store, 2 King St, Toronto, Canada",
+            "currency": "USD",
+            "description": "steel shelf brackets for retail shelving",
+            "hs": "830250",
+            "origin": "USA",
+            "unit": "piece",
+            "quantity": "12",
+            "price": "18.50",
+            "weight": "4",
+            "terms": "DAP Toronto",
+            "freight": "8"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "222.00"
+            },
+            {
+              "kind": "contains",
+              "value": "830250"
+            },
+            {
+              "kind": "contains",
+              "value": "DAP Toronto"
+            },
+            {
+              "kind": "contains",
+              "value": "steel shelf brackets"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "230.00"
+            },
+            {
+              "do": "download",
+              "target": "Download PDF",
+              "type": "pdf"
+            }
+          ]
+        },
+        {
+          "id": "missing-origin",
+          "given": {
+            "description": "Cotton bags",
+            "currency": "EUR",
+            "quantity": "3",
+            "price": "2.55",
+            "insurance": "1"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "8.65"
+            },
+            {
+              "kind": "contains",
+              "value": "origin"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Shipment details stay in your browser."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn shipment parties, currency, terms, item details and charges into a reviewed invoice with live totals, field-linked checks and a matching local PDF and print layout."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "337023a4fd62a779ba11bd2bb1fda39594f6f94f0a374d6270475f30934555a2",
+  "assetPlan": [
+    {
+      "path": "/images/entities/paid-invoices-per-month.svg",
+      "subject": "Paid invoices per month",
+      "purpose": "",
+      "alt": "Paid invoices per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Paid invoices per month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/saved-party-profiles.svg",
+      "subject": "Saved party profiles",
+      "purpose": "",
+      "alt": "Saved party profiles",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Saved party profiles",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/saved-item-profiles.svg",
+      "subject": "Saved item profiles",
+      "purpose": "",
+      "alt": "Saved item profiles",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Saved item profiles",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/batch-invoices-per-import.svg",
+      "subject": "Batch invoices per import",
+      "purpose": "",
+      "alt": "Batch invoices per import",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Batch invoices per import",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#63d5f6;--surface:#ffffff;--surface-alt:#dcf5fc;--text:#092737;--accent:#004f78;--on-accent:#ffffff;--line:#567584;--radius:12px}body{background:var(--background);color:var(--text);font-family:'Source Sans 3',sans-serif;line-height:1.55}h1,h2,h3{font-family:'Changa One',sans-serif;font-weight:400}.ss-tool{background:white;border-radius:var(--radius)}input,select,textarea,.ss-secondary{background:white;color:var(--text);border:1px solid var(--line);border-radius:5px}button,input,select,textarea{font:inherit;transition:background-color 150ms ease}button,summary,label{font-weight:600}a,summary{color:inherit;text-decoration:underline}button,a,summary{cursor:pointer}.ss-primary{background:var(--accent);color:white;border-radius:5px}:is(button,input,select,textarea,summary,a):hover{outline:2px solid #004f78}.ss-primary:hover{background:#00304a;color:white}:is(input,textarea,select):active{background:#dcf5fc;outline:2px solid #004f78}:is(button,a,summary):active,.ss-primary:hover:active{background:#092737;color:white}:is(button,input,select,textarea):disabled,button[aria-disabled=true]{background:#b4deee;color:#14394b}button[aria-disabled=true]:active{background:#92c8dd;color:#092737}:is(input,select,textarea,button,summary,a):focus-visible{outline:3px solid #092737;outline-offset:3px}[aria-invalid=true]{border:2px solid #98201a}[role=alert]{color:#98201a}progress{appearance:none;background:#dcf5fc;color:#004f78;border:1px solid #567584;border-radius:5px}progress::-webkit-progress-bar{background:#dcf5fc}progress::-webkit-progress-value{background:#004f78}progress::-moz-progress-bar{background:#004f78}output,td,[data-total]{font-variant-numeric:tabular-nums}[data-total]{background:#dcf5fc;border-inline-start:double 10px #004f78}[data-state=success] [data-tool-output]{animation:land 180ms ease-out}@keyframes land{from{opacity:.4;transform:translateY(-4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "invoice"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Changa+One:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Invoices",
+      "links": [
+        {
+          "label": "Commercial Invoice",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Commercial Invoice is independent of carriers and customs authorities.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ],
+    "reviewPricing": true
+  }
+}

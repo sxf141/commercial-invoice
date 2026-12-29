@@ -1,0 +1,96 @@
+{
+  "title": "Commercial Invoice — Free Template and PDF Generator",
+  "description": "Create a free commercial invoice for one shipment at a time. Check line totals and charges, then download a PDF or print the same invoice.",
+  "h1": "Commercial Invoice",
+  "heroText": "Use this free commercial invoice template for one shipment at a time. Enter your shipment details, review the amounts and export without opening an account or formatting a spreadsheet.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "How the totals work",
+      "body": "Enter a quantity and unit price to see a line amount. The commercial invoice generator recalculates as you edit. Use the three-letter currency code on your order. Changing USD to CAD changes the label, not the exchange rate or the amounts.",
+      "items": [
+        {
+          "title": "Line amounts",
+          "body": "Each quantity is multiplied by its unit price. The result rounds to two decimal places before it joins the goods subtotal. For example, 3 units at 2.675 give a line amount of 8.03."
+        },
+        {
+          "title": "Freight and insurance",
+          "body": "Open More options to add these charges to the subtotal. If the sale price already includes freight, adding it here would charge for it twice."
+        }
+      ]
+    },
+    {
+      "id": "fields-and-example",
+      "title": "Fill in a shipment",
+      "body": "Suppose a retailer in one city buys brackets for a warehouse in another. The [U.S. International Trade Administration sample](https://beta.trade.gov/article?id=Commercial-Invoice) shows why the buyer and delivery party have separate fields (checked December 29, 2026).",
+      "steps": [
+        {
+          "title": "Identify the sale",
+          "body": "Enter the number from your records, such as CI-1042, and the invoice date. Keep the purchase order number as a separate reference under More options."
+        },
+        {
+          "title": "Name the parties",
+          "body": "Enter your business as the seller and the retailer as the buyer, with both addresses. Put the warehouse in the delivery field and record the agreed delivery terms."
+        },
+        {
+          "title": "Describe the goods",
+          "body": "Write ‘steel shelf brackets for retail shelving’ rather than ‘parts.’ If the price is per bracket, count individual brackets even when they travel in cartons."
+        },
+        {
+          "title": "Check the amount",
+          "body": "At USD 18.50 each, 12 brackets give a subtotal of USD 222.00. Add USD 8.00 in freight for a total of USD 230.00. Use Add item for goods sold at another price."
+        },
+        {
+          "title": "Confirm origin and classification",
+          "body": "Check supplier records for the country of origin. It may differ from the dispatch country. Verify the HS code, which identifies the tariff classification, for each type of goods."
+        }
+      ]
+    },
+    {
+      "id": "review-and-limits",
+      "title": "Before you send the PDF",
+      "body": "A missing field in review links back to its input. It isn’t a customs ruling. [U.S. import invoice rules](https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-F/section-141.86) illustrate how requirements vary by destination (checked December 29, 2026). Ask your broker or carrier what your route requires.",
+      "items": [
+        {
+          "title": "Compare the packing list",
+          "body": "Match each description, count and weight to what’s packed. If only part of the order ships today, check which quantities belong on this invoice."
+        },
+        {
+          "title": "Resolve uncertain prices",
+          "body": "Use a decimal point without a currency symbol. A zero price is an actual value, so don’t use it to stand in for a price you still need to confirm."
+        },
+        {
+          "title": "Check the pages",
+          "body": "Choose A4 or Letter under More options. Print and PDF use the same reviewed values. Open the file to check addresses and page breaks. If you make changes, download a fresh copy."
+        },
+        {
+          "title": "Get help",
+          "body": "Read [how drafts are stored](/privacy/), [report an export issue](/contact/) or [compare plans for repeat shipments](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Prepare your shipment invoice",
+      "body": "[Create an invoice](#tool)"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Commercial Invoice",
+        "url": "https://site.example/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+}

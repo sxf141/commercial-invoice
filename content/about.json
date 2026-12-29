@@ -1,0 +1,46 @@
+{
+  "title": "Commercial Invoice — About the Site",
+  "description": "Who runs Commercial Invoice, how shipment details become a reviewed invoice, and where the shipper’s judgment matters.",
+  "h1": "About Commercial Invoice",
+  "heroText": "Commercial Invoice is for small exporters who prepare their own shipment paperwork without connecting a store.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "From order to PDF",
+      "body": "The [commercial invoice generator](/#tool) calculates each line from the quantity and unit price. Freight and insurance stay separate so you can compare them with the order before printing or saving a PDF. See [where your draft stays](/privacy/)."
+    },
+    {
+      "id": "boundaries",
+      "title": "What you verify",
+      "body": "A check can point to an empty country of origin. It cannot tell you where the goods were made. You confirm origin, tariff codes and destination requirements. The tool doesn’t file declarations or send documents to carriers."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs the site",
+      "body": "Commercial Invoice is an independent site run by its owner, with no affiliation to the brands mentioned. Use the [contact form](/contact/) to flag a field or example that needs correcting."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Commercial Invoice",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://site.example/about/"
+          }
+        ]
+      }
+    ]
+  }
+}

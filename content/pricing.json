@@ -1,0 +1,171 @@
+{
+  "title": "Commercial Invoice Software Pricing",
+  "description": "Compare free commercial invoice preparation with planned options for repeat shipments and CSV batches.",
+  "h1": "Commercial Invoice Software Pricing",
+  "heroText": "Prepare a shipment free. Repeat and Batch are planned options only. Paid orders are closed.",
+  "ctas": [
+    {
+      "label": "Create a free invoice",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Only Free is available today.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Prepare one shipment at a time. Print or download a PDF without a watermark or account."
+        },
+        {
+          "title": "Repeat",
+          "body": "$15 a month. Recommended for regular shipments. Start with saved buyers, sellers and goods, then check what changed."
+        },
+        {
+          "title": "Repeat",
+          "body": "$12.50 a month equivalent, billed $150 yearly. Save 17% compared with monthly billing, rounded to the nearest percent."
+        },
+        {
+          "title": "Batch",
+          "body": "$35 a month. Import shipments from a CSV. Review each draft separately and select which invoices to download as PDFs."
+        },
+        {
+          "title": "Batch",
+          "body": "$29.17 a month equivalent, billed $350 yearly. Save 17% compared with monthly billing, rounded to the nearest percent."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare allowances",
+      "body": "These planned limits apply only when you use a paid feature.",
+      "table": {
+        "columns": [
+          "Allowance",
+          "Free",
+          "Repeat",
+          "Batch"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Paid invoices per month",
+              "Not applicable",
+              "50",
+              "200"
+            ]
+          },
+          {
+            "cells": [
+              "Saved party profiles",
+              "0",
+              "25",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "Saved item profiles",
+              "0",
+              "100",
+              "500"
+            ]
+          },
+          {
+            "cells": [
+              "Batch invoices per import",
+              "0",
+              "0",
+              "25"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "The free editor needs no card."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I reserve a subscription?",
+      "answer": "No. There are no pre-orders or deposits."
+    },
+    {
+      "question": "What counts toward the monthly allowance?",
+      "answer": "Once plans open, the first successful export of a draft using paid features will count once. Reprinting that draft or retrying a download won’t count again. Allowances reset each month, even on yearly plans. Unused invoices won’t roll over."
+    },
+    {
+      "question": "How will I stop renewals?",
+      "answer": "You’ll be able to cancel in billing without giving a reason. See the [subscription terms](/terms/) or [ask billing support](/contact/) for help."
+    },
+    {
+      "question": "What if access is delayed?",
+      "answer": "If access is not delivered by the committed date, you’ll receive a full refund. See the [refund policy](/refund/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Commercial Invoice",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I reserve a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There is no pre-order or payment to make."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What counts toward the monthly allowance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After access opens, a draft that uses paid features counts on its first successful export. Reprints and retries of the same draft do not count again. Allowances refresh monthly even on yearly billing and do not roll over."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel renewal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel from billing without giving a reason. See the [subscription terms](/terms/) or [contact billing support](/contact/) if you need help."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the plan misses its delivery date?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You get a full refund if access is not delivered by the committed date. See the [refund policy](/refund/)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

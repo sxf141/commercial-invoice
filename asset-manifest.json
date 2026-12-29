@@ -1,0 +1,9 @@
+{
+  "available": [
+    "/images/entities/paid-invoices-per-month.svg",
+    "/images/entities/saved-party-profiles.svg",
+    "/images/entities/saved-item-profiles.svg",
+    "/images/entities/batch-invoices-per-import.svg"
+  ],
+  "missing": []
+}
