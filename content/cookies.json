@@ -1,19 +1,25 @@
 {
-  "title": "Commercial Invoice Cookie Policy",
-  "description": "Find out how to manage cookies and site data in your browser and where to ask a privacy question.",
+  "title": "Cookie Policy — Commercial Invoice",
+  "description": "Cookie Policy for Commercial Invoice: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "Cookies are small pieces of information a website can store in your browser. Commercial Invoice is an independent site run by its owner and is not affiliated with the brands it names.",
+  "heroText": "This page states the cookie policy for Commercial Invoice. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "browser-settings",
-      "title": "Manage Browser Storage",
-      "body": "Use your browser’s site settings to view or clear cookies and other site data. Download a PDF of any invoice you need before clearing site data."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "privacy-questions",
-      "title": "Ask About Site Data",
-      "body": "Read the [Privacy Policy](/privacy/) for information about personal data. If you have a question about browser storage, use the [contact form](/contact/) and include the page and browser you were using."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-29"
+  }
 }

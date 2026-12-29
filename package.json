@@ -16,8 +16,13 @@
     "cf-preview": "opennextjs-cloudflare preview"
   },
   "dependencies": {
+    "@fontsource-variable/source-sans-3": "^6.0.1",
+    "@fontsource/changa-one": "^6.0.0",
+    "@fontsource/source-sans-3": "^6.0.1",
     "@opennextjs/cloudflare": "1.20.16",
+    "decimal.js": "^10.6.0",
     "fflate": "0.8.3",
+    "jspdf": "^4.2.1",
     "next": "16.4.5",
     "pdfjs-dist": "6.3.289",
     "react": "19.2.7",

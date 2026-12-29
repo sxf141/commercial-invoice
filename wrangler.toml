@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-312c88f2-2e1-commercial-invo.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_312c88f2-2e1"
 
 [env.preview]
 name = "commercial-invoice-preview"
@@ -41,6 +42,7 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-312c88f2-2e1-commercial-invo.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_312c88f2-2e1"
 
 [env.production]
 name = "commercial-invoice"
@@ -61,3 +63,14 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-312c88f2-2e1-commercial-invo.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_312c88f2-2e1"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "commercial-invoice-preview"
+database_id = "cf270da5-7d3b-47a1-a95c-1050bae83d39"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "commercial-invoice-production"
+database_id = "baa839dc-ed04-4a0a-88e0-5e4e2918a7ca"

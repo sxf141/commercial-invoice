@@ -17,7 +17,10 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  number:'Invoice number', date:'Invoice date', currency:'Currency',seller:'Seller and address',buyer:'Buyer and address',delivery:'Delivery party and address', terms:'Terms and named place',description:'Item description',hs:'HS code',origin:'Country of origin',unit:'Unit', quantity:'Quantity',price:'Unit price', weight:'Net weight (kg)',freight:'Shipping charges',insurance:'Insurance', subtotal:'Goods subtotal', total:'Invoice total', amount:'Amount',paper:'Paper size',logo:'Logo (PNG or JPEG)',reference:'Order reference',notes:'Notes', document:'Commercial Invoice',
+  more:'More options',add:'Add item',line:'Item',duplicate:'Duplicate',remove:'Remove',up:'Move up',down:'Move down',clear:'Clear draft',confirm:'Clear this draft?',yes:'Clear now',cancel:'Cancel',undo:'Undo clear',restored:'Draft restored from this browser.',saveFail:'Browser storage unavailable. Download a PDF before leaving.',removeLogo:'Remove logo',logoError:'Choose a PNG or JPEG under 2 MB.',a4:'A4',letter:'US Letter',
+  amountError:'Enter a non-negative number, up to 24 characters. Use a decimal point.',qtyError:'Enter a quantity above zero.',currencyError:'Enter a three-letter currency code.', enter:'Enter quantity and unit price',enterQty:'Enter quantity',enterPrice:'Enter unit price',fix:'Check highlighted values',review:'Review invoice',edit:'Edit invoice',print:'Print',download:'Download PDF',saving:'Preparing PDF',sent:'PDF sent to your downloads.',loadError:'The PDF writer couldn’t load. Check your connection and try again, or print instead.',saveError:'Couldn’t save the PDF. Try again or use Print.',checks:'Missing details to check',verify:'Verify the details before sending. You can still download this draft.',
+  sample:'Sample invoice',trySample:'Try this sample',leaveSample:'Return to my draft',sampleNote:'Sample mode. Your own draft is unchanged.',sampleSeller:'Reed Works, 12 Main St, Boston, USA',sampleBuyer:'Bay Store, 2 King St, Toronto, Canada',sampleGoods:'Steel shelf brackets for retail shelving',sampleTerms:'DAP Toronto',sampleUnit:'piece',sampleOrigin:'USA', sampleCost:'Shipping',skip:'Skip to content',menu:'Menu',credit:'Built with ShipSite',faq:'Frequently asked questions',back:'Review your invoice',
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 
@@ -52,3 +55,5 @@ export function formatNumber(value: number, language: string, options?: Intl.Num
 export function formatPrice(amount: number, currency: string, language: string): string {
   return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
 }
+export const chrome={skip:'Skip to content',menu:'Menu',credit:'Built with ShipSite',faq:'Questions about commercial invoices',again:'Create a commercial invoice'};
+export const innerWords={email:'Reply email',message:'Message',send:'Send message',sending:'Sending…',sent:'Message received. We’ll reply to the email you provided.',fail:'Your message could not be saved. Check the fields and connection and try again.',contact:'Contact support',privacy:'Read the privacy policy',contents:'On this page',create:'Create a commercial invoice',month:'Monthly',year:'Yearly',planned:'Not for sale',billing:'Billing period'};
