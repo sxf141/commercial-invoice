@@ -29,6 +29,7 @@ export async function api(request,env){
  }
  if(typeof data.name!=='string'||!/^[a-z][a-z0-9_]{1,39}$/.test(data.name)||/^(purchase|refund|checkout_started|checkout_completed)$/.test(data.name))return error('invalid_event');
  const props={};
+ if(data.name==='page_view'&&data.props?.entrance===true)props.entrance=true;
  for(const [key,value] of Object.entries(data.props||{})){
   if(!/^(site_version_id|probe|retry|reason|error|where|tool|tool_id|capability|operation|status|count|format|duration_ms|method|source|result|action|placement|variant|experiment|utm_(source|medium|campaign|content))$/.test(key))continue;
   if(typeof value==='boolean'||typeof value==='number'||(typeof value==='string'&&/^[\w.:/ -]{1,120}$/.test(value)))props[key]=value;

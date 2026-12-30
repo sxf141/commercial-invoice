@@ -926,6 +926,7 @@
     }
   ],
   "footerNote": "Commercial Invoice is independent of carriers and customs authorities.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -934,7 +935,6 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-T1TSHEEMB9"
   },

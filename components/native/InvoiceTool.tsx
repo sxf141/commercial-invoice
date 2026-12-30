@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import type {UiStrings} from '@/lib/ui-strings';
-import {Field,PrimaryAction,ToolFrame} from '@/components/Layout';
+import {Fields,Field,PrimaryAction,ToolFrame} from '@/components/Layout';
 import {blankInvoice,blankItem,calculate,numeric,type Draft,type Item,type Meta} from '@/lib/invoice';
 import {exportInvoice,documentRows} from '@/lib/invoice-document';
 import {track} from '@/lib/shipsite-events';
@@ -85,8 +85,8 @@ export default function InvoiceTool({w}:{w:UiStrings}){
  </div>)}
  <div className="row-fold"><div className="ci-row">{action(w.add,()=>{update({...d,items:[...d.items,blankItem()]});focus(fid('description',d.items.length))})}{old&&action(w.undo,()=>reset(old))}</div>
  <details className="ci-fold"><summary>{w.more}</summary>
- <div className="pair extras">{input('terms')}{input('delivery')}{input('freight')}{input('insurance')}{input('reference')}<Field htmlFor="paper" label={w.paper}><select id="paper" value={d.paper} onChange={e=>update({...d,paper:e.target.value})}><option>{w.a4}</option><option value="letter">{w.letter}</option></select></Field>{input('notes')}
- <Field htmlFor="logo" label={w.logo}><input id="logo" type="file" accept="image/png,image/jpeg" onChange={e=>{logo(e.currentTarget.files?.[0]);e.currentTarget.value=''}}/>{logoError&&<small role="alert">{w.logoError}</small>}{d.logo&&<><img className="ci-logo" alt="" src={d.logo}/>{action(w.removeLogo,()=>update({...d,logo:''}))}</>}</Field></div>
+ <Fields columns={2} className="extras">{input('terms')}{input('delivery')}{input('freight')}{input('insurance')}{input('reference')}<Field htmlFor="paper" label={w.paper}><select id="paper" value={d.paper} onChange={e=>update({...d,paper:e.target.value})}><option>{w.a4}</option><option value="letter">{w.letter}</option></select></Field>{input('notes')}
+ <Field htmlFor="logo" label={w.logo}><input id="logo" type="file" accept="image/png,image/jpeg" onChange={e=>{logo(e.currentTarget.files?.[0]);e.currentTarget.value=''}}/>{logoError&&<small role="alert">{w.logoError}</small>}{d.logo&&<><img className="ci-logo" alt="" src={d.logo}/>{action(w.removeLogo,()=>update({...d,logo:''}))}</>}</Field></Fields>
  <div className="ci-row">{ask?<>{w.confirm}{action(w.cancel,()=>confirm(false))}{action(w.yes,()=>{reset(blankInvoice());remember(d)})}</>:action(w.clear,()=>confirm(true))}</div></details></div>
  <div className="totalbar">{!missing&&<output className="sum"><span>{w.total}</span><strong>{d.currency} {totals.total}</strong></output>}<PrimaryAction type="submit" data-tool-primary="" aria-disabled={!!missing}>{label}</PrimaryAction></div>
  {notice&&<small role="status">{notice}</small>}
