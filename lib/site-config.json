@@ -45,6 +45,18 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/new-page/",
+      "contentKey": "new-page",
+      "title": "How to Fill Out a Commercial Invoice: Two-Product Example",
+      "description": "Match an order to a packing list, enter two products, reconcile freight and check each description in the exported commercial invoice PDF.",
+      "index": true,
+      "canonical": "/new-page/",
+      "navLabel": "Invoice guide",
+      "role": "guide",
+      "indexPolicy": "index",
+      "publicExposure": true
+    },
+    {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Commercial Invoice Software Pricing",
@@ -892,6 +904,10 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "label": "Invoice guide",
+          "href": "/new-page/"
         },
         {
           "label": "About",

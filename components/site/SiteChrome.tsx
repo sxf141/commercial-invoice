@@ -16,5 +16,5 @@ export function SiteHeader({config,currentPath}:{config:SiteConfig;currentPath:s
 }
 export function SiteFooter({config}:{config:SiteConfig}) {
  const pathname=usePathname();
- return <Footer smallprint={<><p>{config.footerNote}</p>{pathname==="/"&&<p>Last updated: <time dateTime="2026-12-30">December 30, 2026</time></p>}<a href="https://shipsite.ai/">{chrome.credit}</a></>}>{(config.footerGroups??[]).map(group=><div key={group.title}><strong>{group.title}</strong>{group.links.map(link=><a href={link.href} key={link.href}>{link.label}</a>)}</div>)}</Footer>
+ return <Footer smallprint={<><p>{config.footerNote}</p>{config.contactEmail && <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>}{pathname==="/"&&<p>Last updated: <time dateTime="2026-12-30">December 30, 2026</time></p>}<a href="https://shipsite.ai/">{chrome.credit}</a></>}>{(config.footerGroups??[]).map(group=><div key={group.title}><strong>{group.title}</strong>{group.links.map(link=><a href={link.href} key={link.href}>{link.label}</a>)}</div>)}</Footer>
 }

@@ -1,0 +1,81 @@
+{
+  "title":"How to Fill Out a Commercial Invoice: Two-Product Example",
+  "description":"Match an order to a packing list, enter two products, reconcile freight and check each description in the exported commercial invoice PDF.",
+  "h1":"How to Fill Out a Commercial Invoice",
+  "heroText":"Choose Try this sample below the editor, then follow along to add four cotton tote bags to the bracket order.",
+  "ctas":[],
+  "sections":[
+    {
+      "id":"packing-list",
+      "title":"Match the order to the packing list",
+      "body":"Start with the unit the buyer agreed to pay for. In this order the buyer pays for each bracket and each bag. The warehouse counts cartons as well as pieces. You need two invoice lines because you have two different products, even if the warehouse puts everything in one box.",
+      "table":{"caption":"Practice packing list","columns":["Carton","Contents"],"rows":[{"cells":["A","6 steel shelf brackets"]},{"cells":["B","6 steel shelf brackets"]},{"cells":["C","4 cotton tote bags"]}]},
+      "items":[
+        {"title":"Check the shipment first.","body":"Put the latest accepted order beside the final packing list. Match the order reference, delivery location and dispatch details. If the buyer placed two similar orders, check the product codes and revisions before you combine counts. An earlier pick list can include goods the packer later set aside."},
+        {"title":"Read across cartons.","body":"Trace the bracket product code through A and B. Tick both entries and write 6 + 6 = 12 beside the bracket line on the order. Carton C accounts for all four bags. You should have no unticked contents and no order line without a matching count."},
+        {"title":"Resolve a short shipment.","body":"Suppose the order says four bags but the packing list shows only three. Ask the packer to count them again. If one is going later, confirm the split shipment with the buyer and agree which goods and charges belong to this dispatch. If all four are there, have the packing list corrected before you use it."},
+        {"title":"Keep the price source separate.","body":"Take the currency, unit prices and agreed shipping charge from the sale documents. A carton label might show a warehouse cost or no value at all. Neither tells you what the buyer agreed to pay."}
+      ]
+    },
+    {
+      "id":"parties",
+      "title":"Who bought the goods, and where are they going?",
+      "body":"Look at the sample headed CI-1042. Reed Works sold the goods to Bay Store. If Bay Store asks for delivery to a warehouse, the warehouse receives the cartons but Bay Store still bought the goods. Keep the buyer on the invoice and add the receiving location separately.",
+      "table":{"caption":"Address check for CI-1042","columns":["Field","Sample entry"],"rows":[{"cells":["Seller and address","Reed Works, 12 Main St, Boston, USA"]},{"cells":["Buyer and address","Bay Store, 2 King St, Toronto, Canada"]},{"cells":["Terms and named place","DAP Toronto"]}]},
+      "items":[
+        {"title":"Use the sale record for the names.","body":"Compare the seller address with your business records and the buyer address with the billing instructions. Include the full business names, street and unit numbers, city, region, postal code where applicable and country. The practice addresses are abbreviated. Use complete, confirmed addresses for your shipment."},
+        {"title":"Use the delivery instructions for the destination.","body":"Open **More options** and find **Delivery party and address**. For a separate warehouse, enter its receiving name and physical address, including any dock or building identifier the buyer supplied. Read that block against the shipping label. Resolve a different postcode with the buyer before dispatch."},
+        {"title":"Check the agreed handover point.","body":"The sample uses a city for practice. For a sale under a delivery rule, copy the agreed rule, precise named place and applicable version from the contract. Ask for clarification if the agreement names only a city but the buyer has several sites there."},
+        {"title":"Keep both references.","body":"For your own sale, use your invoice numbering sequence and issue date. Put the buyer’s purchase order number in **Order reference** so the receiving team can find the sale without treating your invoice number as their order number."}
+      ]
+    },
+    {
+      "id":"two-lines",
+      "title":"Turn two products into two invoice lines",
+      "body":"Check for the sample mode message before you experiment. The starting numbers alone can be misleading: the editor can already show 12 and 18.50 before you load the example. The loaded sample includes the bracket description, the parties and shipping. Your personal draft stays separate during the exercise.",
+      "table":{"caption":"Item 2 entry sheet","columns":["Field","Type this"],"rows":[{"cells":["Item description","Cotton tote bags for shopping"]},{"cells":["Unit","piece"]},{"cells":["Quantity","4"]},{"cells":["Unit price","7.50"]}]},
+      "items":[
+        {"title":"Keep the bracket row.","body":"Leave **Currency** at USD. Read the existing row from left to right: steel shelf brackets, piece, 12, 18.50. The **Amount** beside that row should be 222.00. This is your first line total. If it differs, check that the unit price is for one bracket rather than a pair."},
+        {"title":"Select Add item.","body":"The cursor moves to the new description. Enter the bag details from the entry sheet. Leave the other new fields blank for the next check. Use a decimal point and type the price without a currency symbol. When quantity and price are filled in, look for 30.00 on Item 2."},
+        {"title":"Why not Duplicate?","body":"Duplicate copies the entire row. It can be useful for another variant of the same product, but here it would give a cotton bag the classification, origin and weight of a steel bracket until you replaced them. A blank row makes the unanswered questions visible."},
+        {"title":"Match the buyer’s sequence.","body":"If the buyer lists bags first, use **Move up** on the bag row. Check that its quantity and price move with it. Move it back down for this walkthrough so the bracket appears first in the exported file."}
+      ]
+    },
+    {
+      "id":"product-details",
+      "title":"Check descriptions, HS codes, origin and net weight",
+      "body":"Imagine opening carton C with only the invoice to identify what belongs inside. “Accessories” could describe almost anything. “Cotton tote bags for shopping” gives you a product, material and use. If the order distinguishes lined and unlined versions, include the verified construction or model that separates them.",
+      "table":{"caption":"Evidence for the bag line","columns":["Detail","Where to look"],"rows":[{"cells":["Material and use","Product specification"]},{"cells":["HS code","Applicable tariff and classification records"]},{"cells":["Origin","Manufacturer’s supporting records"]},{"cells":["Net weight","Unpacked goods or verified packing data"]}]},
+      "items":[
+        {"title":"Classify each product independently.","body":"The bracket sample displays 830250. Treat it as sample data, not a classification decision for your goods. For the bags, collect the outer material, construction and intended use. Check the tariff for the relevant market and confirm any additional digits required with your broker or customs authority. Keep the product description even after entering the code."},
+        {"title":"Distinguish origin from dispatch.","body":"A parcel leaving Boston tells you where it shipped from. It does not establish where the bags originate. Check production records against the origin rules that apply to your shipment. If the supplier gives only a distribution address, ask for the manufacturing details before filling the field."},
+        {"title":"Weigh the goods for each line.","body":"Use the combined net weight in kilograms for the quantity on that row. The sample shows 4 kg for all twelve brackets. For the bags, weigh the four together without the carton or multiply a verified weight per bag by four. If the scale reads grams, divide the combined reading by 1,000."},
+        {"title":"Test the missing details.","body":"Select **Review invoice**. Under **Missing details to check**, choose an Item 2 field to return to it. The exercise supplies no verified bag code, origin or weight, so leave those open in the practice copy. For a real shipment, resolve the gaps before sending. A filled field can still contain the wrong value."}
+      ]
+    },
+    {
+      "id":"freight",
+      "title":"Reconcile the goods subtotal and freight",
+      "body":"In **More options**, inspect **Shipping charges** before typing anything. The sample already includes USD 8.00 for this shipment. Adding the bags changes the merchandise value; the agreed freight in this exercise stays fixed. Leave Insurance empty because there is no separate insurance charge in the order.",
+      "table":{"caption":"Expected review in USD","columns":["Entry","Amount"],"rows":[{"cells":["12 × 18.50","222.00"]},{"cells":["4 × 7.50","30.00"]},{"cells":["Goods subtotal","252.00"]},{"cells":["Shipping charges","8.00"]},{"cells":["Insurance","0.00"]},{"cells":["Invoice total","260.00"]}]},
+      "items":[
+        {"title":"Check the goods before the total.","body":"Return to review and add the two amounts in the goods table. Compare that sum with the merchandise portion of the order. If they disagree, work back through the individual rows. Changing freight to close the gap would leave the wrong value attached to a product."},
+        {"title":"Work backwards from the amount due.","body":"Subtract the goods subtotal from the invoice total. The remainder should match the separately billed charges on the order. If a carrier quote differs from that remainder, check the sale agreement before passing any difference to the buyer."},
+        {"title":"Watch for inclusive pricing.","body":"On another order the seller might quote a delivered unit price with transport already included. Check whether the buyer owes anything extra. If a separate freight breakdown is required for reporting, confirm how to show it without increasing what the buyer owes."}
+      ]
+    },
+    {
+      "id":"mistakes",
+      "title":"Find and fix mistakes in the amounts and exported descriptions",
+      "body":"Use **Edit invoice** to try one error at a time. Restore the correct entry after each test. This lets you tell whether a discrepancy starts in the goods table, in the charges below it or only in the wording.",
+      "table":{"caption":"Error fingerprints in USD","columns":["What changed","What review shows"],"rows":[{"cells":["2 cartons as 2 pieces","Brackets 37.00 · Total 75.00"]},{"cells":["Shipping entered twice","Goods 252.00 · Total 268.00"]},{"cells":["Wrong bag description","Total still 260.00"]}]},
+      "items":[
+        {"title":"Count cartons instead of pieces.","body":"Change Item 1 Quantity from 12 to 2. The goods subtotal drops to 67.00. The missing 185.00 equals ten brackets at the agreed price. Count the contents of cartons A and B again and put 12 back. Keep the unit as piece."},
+        {"title":"Double the charge.","body":"Simulate adding the same freight twice by changing Shipping charges from 8 to 16. Both line amounts still match the order. The extra 8.00 appears entirely below the subtotal. Replace 16 with 8 and review again."},
+        {"title":"Make a wording error that passes the arithmetic check.","body":"Replace only the bag description with the bracket description. Select Review invoice and then **Download PDF**. Open the PDF download itself. Cover the amounts and read the first description against the packing list: “Steel shelf brackets for retail shelving” belongs with A and B. Read the second against C. A second steel entry leaves the cotton bags unaccounted for."},
+        {"title":"Correct the source and export again.","body":"Restore “Cotton tote bags for shopping” on Item 2. Open the newest file and trace each description across any wrapped lines to its own quantity, price and amount. You should see the steel description with 12 at 18.50 and the cotton description with 4 at 7.50. Check the last words of both descriptions for clipping, especially around page breaks."},
+        {"title":"Keep the practice file out of the shipment.","body":"If review is correct but the newest PDF still loses text, try **Print** and inspect the print preview before using it. Report a persistent mismatch through [Contact](/contact/) with the sample steps. Choose **Return to my draft** when you finish practicing."}
+      ]
+    }
+  ]
+}
