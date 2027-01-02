@@ -8,7 +8,7 @@
     {
       "id": "method",
       "title": "From order to PDF",
-      "body": "The [commercial invoice generator](/#tool) calculates each line from the quantity and unit price. Freight and insurance stay separate so you can compare them with the order before printing or saving a PDF. See [where your draft stays](/privacy/)."
+      "body": "The [commercial invoice generator](/#tool) calculates each line from the quantity and unit price. Freight and insurance stay separate so you can compare them with the order before printing or saving a PDF. Follow our example to see [how to turn a two-product packing list into a commercial invoice](/new-page/). See [where your draft stays](/privacy/)."
     },
     {
       "id": "boundaries",
