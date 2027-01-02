@@ -5,7 +5,8 @@ import type {NativeRouteProps} from './registry';
 import {innerWords as w} from '@/lib/ui-strings';
 export default function PricingPage({config,content,route}:NativeRouteProps){
  return <><SiteHeader config={config} currentPath={route.path}/><main className="inside prices" id="main">
- <header className="page-head"><h1>{content.h1}</h1><p>{renderCopy(content.heroText)}</p></header>
+ <header className="page-head"><h1>{content.h1}</h1><p>{renderCopy(content.heroText)}</p>
+ <small>Last updated: <time dateTime="2026-12-29">December 29, 2026</time></small></header>
  {content.sections.map(part=><Section key={part.id} id={part.id} title={part.title}>
  <p>{part.body}</p>
  {part.items?.length?<div className="ss-stack">{[true,false].map(free=><Plans key={String(free)}>{part.items?.filter((it,i,all)=>(i===0)===free && all.findIndex(x=>x.title===it.title)===i).map(item=>{
